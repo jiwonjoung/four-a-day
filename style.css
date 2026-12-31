@@ -132,6 +132,9 @@ button:disabled { cursor: default; }
   animation: pop 0.4s cubic-bezier(0.3, 1.5, 0.5, 1);
 }
 .result h2 { font: 400 28px/1.15 var(--display); text-wrap: balance; }
+/* Holds the result panel and anything offered beneath it, kept apart. */
+.result-slot { display: flex; flex-direction: column; gap: 16px; }
+.result-slot:empty { display: none; }
 .result .muted { color: inherit; opacity: 0.8; }
 .share-box {
   width: 100%; min-height: 96px; padding: 10px; border: 2px solid var(--line); border-radius: 14px;

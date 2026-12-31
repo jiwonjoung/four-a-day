@@ -28,7 +28,7 @@ export function mount(el, ctx) {
   const msg = h('p', { class: 'msg', role: 'status' });
   const undo = h('button', { class: 'btn', type: 'button', onclick: () => { s.levels = s.history.pop(); sel = null; message = ''; ctx.save(); update(); } }, 'Undo');
   const restart = h('button', { class: 'btn', type: 'button', onclick: reset }, 'Start over');
-  const resultSlot = h('div');
+  const resultSlot = h('div', { class: 'result-slot' });
   el.replaceChildren(goal, h('div', { class: 'jugs' }, jugs.map((j) => j.wrap)), count, msg, h('div', { class: 'row' }, undo, restart), resultSlot);
 
   function reset() {
