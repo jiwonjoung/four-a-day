@@ -43,9 +43,9 @@ function home() {
   app.removeAttribute('data-game');
   app.replaceChildren(
     h('header', { class: 'masthead' },
-      h('h1', null, h('span', { html: logo }), 'Minigames'),
+      h('h1', null, h('span', { html: logo }), 'Mini games'),
       h('p', { class: 'muted small' }, `No. ${day}, ${date.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}`)),
-    h('p', { class: 'intro' }, 'Four small logic puzzles. New ones arrive at midnight, gentle on Monday and harder by the weekend.'),
+    h('p', { class: 'intro' }, 'New ones arrive at midnight, gentle on Monday and harder by the weekend.'),
     h('ul', { class: 'games' }, GAMES.map((g) => {
       const state = saved(g.id, day);
       const status = (state && g.mod.status(state)) || 'Play';
@@ -102,7 +102,7 @@ function game(g, practice) {
   const play = h('div', { class: 'play' });
   app.setAttribute('data-game', g.id);
   app.replaceChildren(
-    h('a', { class: 'back', href: '#home' }, 'Minigames'),
+    h('a', { class: 'back', href: '#home' }, 'Mini games'),
     h('header', { class: 'game-head' },
       h('span', { class: 'game-art', html: art[g.id] }),
       h('div', null,
