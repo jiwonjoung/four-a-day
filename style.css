@@ -26,6 +26,8 @@
   --toy: var(--violet);
   --display: 'Caprasimo', 'Cooper Black', Georgia, serif;
   --body: 'Figtree', 'Avenir Next', 'Segoe UI', sans-serif;
+  /* Digits to be read at a glance are set in the plain face; the display face is for names. */
+  --digit: var(--body);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -167,7 +169,7 @@ button:disabled { cursor: default; }
 .num {
   display: inline-grid; place-items: center; min-width: 46px; height: 46px; padding: 0 6px;
   border: 2px solid var(--line); border-radius: 13px; background: var(--card); box-shadow: 0 3px 0 var(--line);
-  font: 400 22px/1 var(--display);
+  font: 800 25px/1 var(--digit); font-variant-numeric: lining-nums tabular-nums;
 }
 .mark { padding: 4px 11px; border-radius: 99px; font-weight: 700; font-size: 14px; }
 .yes .mark { background: var(--yes-tint); color: var(--yes); }
@@ -179,7 +181,7 @@ button:disabled { cursor: default; }
   height: 50px; border: 2px solid var(--line); border-radius: 13px; background: var(--card);
   box-shadow: inset 0 3px 0 var(--line);
 }
-.num-in { width: 58px; text-align: center; font: 400 22px/1 var(--display); }
+.num-in { width: 58px; text-align: center; font: 800 25px/1 var(--digit); font-variant-numeric: lining-nums tabular-nums; }
 .note-in { flex: 1 1 200px; min-width: 0; padding: 0 14px; font-size: 16px; }
 .num-in:focus, .note-in:focus { border-color: var(--accent); outline: none; box-shadow: inset 0 3px 0 var(--tint); }
 .note-in::placeholder { color: var(--muted); opacity: 1; }
@@ -194,7 +196,7 @@ button:disabled { cursor: default; }
 .cell {
   aspect-ratio: 1; padding: 0; border: 2px solid var(--line); border-radius: 18px;
   background: var(--paper); box-shadow: inset 0 4px 0 var(--line);
-  font: 400 42px/1 var(--display); display: grid; place-items: center;
+  font: 800 42px/1 var(--digit); font-variant-numeric: lining-nums tabular-nums; display: grid; place-items: center;
 }
 .cell.set { background: var(--card); box-shadow: 0 4px 0 var(--line); }
 .cell.sel { border-color: var(--accent); background: var(--tint); box-shadow: inset 0 4px 0 color-mix(in oklab, var(--tint), #000 12%); }
@@ -202,7 +204,7 @@ button:disabled { cursor: default; }
 .cell .notes { display: grid; grid-template-columns: repeat(3, 1fr); width: 78%; font: 600 13px/1.45 var(--body); color: var(--muted); }
 .cell.sel .notes { color: var(--ink); }
 .pad { display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px; margin-top: 14px; }
-.pad .btn { padding: 9px 0; font: 400 20px/1.1 var(--display); }
+.pad .btn { padding: 9px 0; font: 800 21px/1.1 var(--digit); font-variant-numeric: lining-nums tabular-nums; }
 .pad .btn.word { font: 700 14px/1 var(--body); }
 .pad .btn.used { background: var(--paper); color: var(--muted); box-shadow: inset 0 3px 0 var(--line); }
 .pad-actions { margin-top: 12px; }
@@ -232,7 +234,7 @@ button:disabled { cursor: default; }
 .jug.goal .face::before, .jug.goal .face::after {
   box-sizing: border-box; width: 12px; height: 7px; background: none; border: 3px solid var(--toy-ink); border-bottom: 0; border-radius: 12px 12px 0 0;
 }
-.jug-level { font: 400 30px/1 var(--display); }
+.jug-level { font: 800 30px/1 var(--digit); font-variant-numeric: lining-nums tabular-nums; }
 .jug-cap { font-size: 14px; color: var(--muted); }
 
 /* Scales */
