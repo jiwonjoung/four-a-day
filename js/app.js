@@ -9,7 +9,7 @@ import * as scales from './ui/scales.js';
 // tag: the game in one line, for the home page. how: the rules, shown above the puzzle.
 const GAMES = [
   { id: 'falsify', name: 'Falsify', mod: falsify, tag: 'Work out the secret rule.', how: 'A secret rule accepts some triples of numbers and rejects others. Test triples of your own, then sit a five-question exam.' },
-  { id: 'nine', name: 'Nine', mod: nine, tag: 'Fit 1 to 9 into the grid.', how: 'Place the digits 1 to 9 in the grid, each once.' },
+  { id: 'nine', name: 'Nine', mod: nine, tag: 'Fit 1 to 9 into the grid.', how: 'Place the digits 1 to 9 in the grid.' },
   { id: 'pour', name: 'Pour', mod: pour, tag: 'Measure it out with three jugs.', how: 'Pour water between three jugs until one of them holds exactly the amount asked for.' },
   { id: 'scales', name: 'Scales', mod: scales, tag: 'Line the shapes up by weight.', how: 'No two shapes weigh the same. Read the balances, then line the shapes up from lightest to heaviest.' },
 ];

@@ -116,7 +116,7 @@ export function mount(el, ctx) {
         h('div', null, grid, pad, actions, h('p', { class: 'msg bad', role: 'status' }, message)),
         h('div', null, clues,
           h('p', { class: 'tally small muted' }, tally, s.checks ? `, ${plural(s.checks, 'check')}` : ''),
-          s.done ? null : h('p', { class: 'small muted' }, 'Nothing is checked until you fill the grid and press Check grid. Tap a clue to cross it off.'))),
+          s.done ? null : h('p', { class: 'small muted' }, 'Tap a clue to cross it off.'))),
     ];
     if (s.done) parts.push(ctx.result(outcome(s), `It took ${clock(s.seconds)}.`, shareText(s, ctx.label)));
     el.replaceChildren(...parts);
